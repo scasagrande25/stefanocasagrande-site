@@ -56,6 +56,15 @@ a{color:#240F32;text-decoration:none}a:hover{text-decoration:underline;text-deco
 @media (max-width: 767px) { .lang-link { position: fixed; top: 16px; right: 72px; z-index: 60; margin-right: 0 !important; } }
 /* the desktop nav links carry an inline display:flex, so hide them on phones with !important */
 @media (max-width: 767px) { .nav { display: none !important; } }
+/* phones: stack the hero (text, then portrait) in normal flow. The desktop hero is positioned in px
+   computed at build time for a 1440x900 screen, which overlaps the text on phones. */
+@media (max-width: 767px) {
+  #top { height: auto !important; }
+  #top > div { position: relative !important; height: auto !important; overflow: visible !important; padding: 104px 22px 56px !important; box-sizing: border-box; }
+  #heroText { position: relative !important; left: auto !important; top: auto !important; width: 100% !important; transform: none !important; opacity: 1 !important; }
+  #heroPh { position: relative !important; left: auto !important; top: auto !important; width: 100% !important; height: auto !important; aspect-ratio: 4 / 5; border-radius: 20px !important; margin-top: 36px; }
+  #heroGlass, #heroTk { display: none !important; }
+}
 
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Stefano Casagrande","url":"https://stefanocasagrande.com/","image":"https://stefanocasagrande.com/assets/stefano-casagrande.jpg","jobTitle":"Entrepreneur","description":"Stefano Casagrande is an Italian engineer and entrepreneur, founder and CEO of DaVinci Salute (now Elty), a digital health platform used by over a million patients in Italy. Unipol Group took a majority stake in 2023; he exited in 2026.","email":"mailto:sfncasagrande@gmail.com","nationality":{"@type":"Country","name":"Italy"},"homeLocation":{"@type":"Place","name":"Como, Italy"},"knowsLanguage":["Italian","English","Russian"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Politecnico di Milano"},{"@type":"CollegeOrUniversity","name":"Bocconi University"}],"worksFor":{"@type":"Organization","name":"DaVinci Salute (Elty)","url":"https://www.elty.it"},"award":"Peres Heritage Initiative 2021, The European House – Ambrosetti","knowsAbout":["Digital health","Healthcare","Artificial intelligence","Primary care","Startups","Management consulting","Pharmaceutical operations"],"sameAs":["https://www.linkedin.com/in/s-casagrande/"]}</script>
