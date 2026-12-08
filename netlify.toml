@@ -1,4 +1,5 @@
 [build]
+  command = "node scripts/sitemap.js"
   publish = "."
 
 [[headers]]
