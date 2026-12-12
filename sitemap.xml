@@ -8,6 +8,8 @@
   </url>
   <url>
     <loc>https://stefanocasagrande.com/it/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://stefanocasagrande.com/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://stefanocasagrande.com/it/"/>
     <lastmod>2026-12-08</lastmod>
   </url>
 </urlset>

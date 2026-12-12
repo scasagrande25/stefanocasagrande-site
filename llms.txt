@@ -30,9 +30,9 @@ Stefano Casagrande is an Italian tech entrepreneur. He is the founder and CEO of
 
 ## Selected press
 
-- [Harvard Business Review Italia, 2020](https://www.hbritalia.it/gennaio-febbraio-2020/2020/01/09/news/davinci-porta-la-sanita-nel-futuro-3879/): DaVinci and healthcare's future.
-- [Sanità Digitale, 2025](https://www.sanita-digitale.com/in-evidenza/intelligenza-artificiale-un-alleato-per-i-medici-non-un-sostituto/): op-ed on AI in medicine.
-- [È Successo podcast, 2019](https://www.youtube.com/watch?v=9-OV_jCton4).
+- [Harvard Business Review Italia, 2020](https://www.hbritalia.it/gennaio-febbraio-2020/2020/01/09/news/davinci-porta-la-sanita-nel-futuro-3879/): article on DaVinci and the future of healthcare.
+- [Sanità Digitale](https://www.sanita-digitale.com/in-evidenza/intelligenza-artificiale-un-alleato-per-i-medici-non-un-sostituto/): article on AI in medicine that quotes Stefano Casagrande.
+- [YouTube video, "Lancia la prima App di Telemedicina in Italia"](https://www.youtube.com/watch?v=9-OV_jCton4): interview on launching Italy's first telemedicine app.
 
 ## Contact
 

@@ -16,7 +16,7 @@ const entries = [];
 for (const p of pages) {
   if (!fs.existsSync(path.join(ROOT, p.file))) continue;
   const loc = p.en || p.it;
-  const alt = (p.en && p.it && fs.existsSync(path.join(ROOT, 'it/index.html')))
+  const alt = fs.existsSync(path.join(ROOT, 'index.html')) && fs.existsSync(path.join(ROOT, 'it/index.html'))
     ? `\n    <xhtml:link rel="alternate" hreflang="en" href="${DOMAIN}/"/>\n    <xhtml:link rel="alternate" hreflang="it" href="${DOMAIN}/it/"/>`
     : '';
   entries.push(`  <url>\n    <loc>${DOMAIN}${loc}</loc>${alt}\n    <lastmod>${today}</lastmod>\n  </url>`);
